@@ -1,0 +1,18 @@
+{
+  "name": "Tutorías Tutor Juan",
+  "short_name": "Tutor Juan",
+  "description": "Gestión de tutorías: estudiantes, agenda, asistencia, seguimiento académico, finanzas y reportes. Aprende • Emprende • Innova.",
+  "lang": "es-DO",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0B3A73",
+  "theme_color": "#0B3A73",
+  "categories": ["education", "productivity", "business"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

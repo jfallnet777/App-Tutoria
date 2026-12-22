@@ -1,0 +1,19 @@
+TUTORÍAS TUTOR JUAN · App para Android (PWA)
+Aprende • Emprende • Innova
+
+ACTUALIZAR LA APP QUE YA TIENES
+1. Antes de nada, en la app instalada: Configuración > Tus datos > Descargar copia de seguridad.
+2. En tu sitio (Netlify o GitHub Pages) borra los archivos anteriores, incluida la carpeta "icons", y sube todos estos archivos sueltos, sin carpetas.
+3. Abre la app con internet. Se actualiza sola; si no ves el cambio, ciérrala y ábrela otra vez.
+
+INSTALARLA POR PRIMERA VEZ
+1. Sube estos archivos a un sitio con https (por ejemplo, app.netlify.com/drop).
+2. En el celular Android abre el enlace con Google Chrome.
+3. Toca "Instalar la app" o, en el menú de Chrome (⋮), "Instalar aplicación".
+
+CÓMO COMPROBAR QUE QUEDÓ BIEN
+- El ícono es el sello blanco con aro naranja y el símbolo TJ.
+- La app abre en azul marino con la franja azul, verde y naranja arriba.
+- En Configuración aparece el "Catálogo de tutorías, cursos y programas".
+
+Tus datos se guardan en el teléfono. Descarga una copia de seguridad cada cierto tiempo.
